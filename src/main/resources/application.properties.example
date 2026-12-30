@@ -1,0 +1,10 @@
+spring.application.name=Order-inventory-saas
+
+spring.datasource.url=jdbc:sqlserver://localhost:1433;databaseName=order_inventory;encrypt=true;trustServerCertificate=true
+spring.datasource.username=YOUR_SQL_USERNAME
+spring.datasource.password=YOUR_SQL_PASSWORD
+spring.datasource.driver-class-name=com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
